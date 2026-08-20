@@ -1,6 +1,6 @@
 # Claude Desktop Practice
 
-A small practice project for learnning the GitHub pull request workflow.
+A small practice project for learning the GitHub pull request workflow.
 
 ## What's here
 
